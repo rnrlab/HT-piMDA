@@ -1,0 +1,16 @@
+[general]
+species = human
+window = WINDOW_LEN
+ploidy = 2
+breakPointThreshold = 0.8
+inputFormat = BAM
+chrFiles = Human_gDNA_T2T/chr/
+chrLenFile = ./Human_gDNA_T2T/T2T-CHM13v2.0.fna.fai
+forceGCcontentNormalization = 1
+numberOfProcesses = 16
+outputDir = OUTPUT_PATH
+
+[sample]
+mateFile = TEST_SAMPLE_PATH
+inputFormat = BAM
+mateOrientation = FR
